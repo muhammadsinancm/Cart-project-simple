@@ -1,0 +1,9 @@
+.Datas {
+    width: 300px;
+    height: 100%;
+    color: blueviolet;
+    background: rgb(82, 147, 243);
+    margin-left: 500px;
+    padding-left: 50px;
+    border-radius: 30px;
+}
